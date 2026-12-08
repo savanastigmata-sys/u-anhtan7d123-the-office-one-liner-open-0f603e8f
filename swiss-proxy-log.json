@@ -1,0 +1,97 @@
+{
+ "entries": {
+  "C1": "Standup was 15 minutes. Mark's update took 14 of them.",
+  "C2": "I filed my expenses. Finance filed them under 'creative writing.'",
+  "C6": "The new hire asked what we do. We've been in a meeting about it since Monday.",
+  "C8": "I asked IT for a second monitor. They gave me a second meeting about monitors.",
+  "B1": "I booked a fake Friday meeting called 'Project Atlas' so nobody would disturb me, and three months later I'm losing an argument about its budget.",
+  "B2": "For six years I've copied Brenda from the third floor into every email, and today I learned Brenda is a printer.",
+  "B3": "Our sprint board has three columns: To Do, Doing, and Waiting on Dave \u2014 Dave left in March.",
+  "B4": "I put 'Never reply-all' in AGENTS.md \u2014 my agent removed the line, replied-all to the all-hands, and put the line back."
+ },
+ "scores": {
+  "C1": 1.5,
+  "C2": 1.0,
+  "C6": 2.0,
+  "C8": 1.0,
+  "B1": 3.0,
+  "B2": 1.5,
+  "B3": 1.5,
+  "B4": 0.5
+ },
+ "log": [
+  {
+   "round": 1,
+   "swap": false,
+   "before": {
+    "C1": 0.0,
+    "C2": 0.0,
+    "C6": 0.0,
+    "C8": 0.0,
+    "B1": 0.0,
+    "B2": 0.0,
+    "B3": 0.0,
+    "B4": 0.0
+   },
+   "after": {
+    "C1": 1.0,
+    "C2": 0.0,
+    "C6": 1.0,
+    "C8": 0.0,
+    "B1": 1.0,
+    "B2": 0.0,
+    "B3": 1.0,
+    "B4": 0.0
+   }
+  },
+  {
+   "round": 2,
+   "swap": true,
+   "before": {
+    "C1": 1.0,
+    "C2": 0.0,
+    "C6": 1.0,
+    "C8": 0.0,
+    "B1": 1.0,
+    "B2": 0.0,
+    "B3": 1.0,
+    "B4": 0.0
+   },
+   "after": {
+    "C1": 1.0,
+    "C2": 0.0,
+    "C6": 2.0,
+    "C8": 1.0,
+    "B1": 2.0,
+    "B2": 0.5,
+    "B3": 1.0,
+    "B4": 0.5
+   }
+  },
+  {
+   "round": 3,
+   "swap": false,
+   "before": {
+    "C1": 1.0,
+    "C2": 0.0,
+    "C6": 2.0,
+    "C8": 1.0,
+    "B1": 2.0,
+    "B2": 0.5,
+    "B3": 1.0,
+    "B4": 0.5
+   },
+   "after": {
+    "C1": 1.5,
+    "C2": 1.0,
+    "C6": 2.0,
+    "C8": 1.0,
+    "B1": 3.0,
+    "B2": 1.5,
+    "B3": 1.5,
+    "B4": 0.5
+   }
+  }
+ ],
+ "note": "PROXY judge: Gemini gemini-3-flash-preview, NOT the real judge (GLM-5.3-flash)."
+}
